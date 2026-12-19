@@ -3,6 +3,7 @@
 import { motion, useMotionValue, useScroll, useTransform } from "motion/react";
 import { useEffect, useRef } from "react";
 import Img from "@/components/ui/Img";
+import { CollectionIndex, StackingRooms } from "@/components/sections/MehfilSections";
 import { img, type Photo } from "@/lib/images";
 import {
   ease,
@@ -133,6 +134,9 @@ export default function Rajwada() {
         </div>
       </section>
 
+      {/* STACKING ROOMS */}
+      <StackingRooms />
+
       {/* HORIZONTAL COLLECTION */}
       <HorizontalScroll
         className="bg-maroon-deep text-ivory"
@@ -163,6 +167,9 @@ export default function Rajwada() {
           </article>
         ))}
       </HorizontalScroll>
+
+      {/* COLLECTION INDEX */}
+      <CollectionIndex />
 
       {/* EDITORIAL DUO */}
       <section className="grid md:grid-cols-[1.2fr_1fr]">
